@@ -1,0 +1,20 @@
+Entidades
+Salas(nome, capacidade, status)
+Usuários(nome, matricula, curso)
+Reservas(idSala, idUsuario, data/hora inicío e fim)
+
+Relacionamentos
+usuario hasMany reserva
+sala hasMany reserva
+reserva belongsTo usuario
+reserva belongsTo sala
+
+Regras de Negócio
+3 reservas por usuario
+1 sala pode ser reservada diversas vezes em datas diferentes
+cada reserva pertence a apenas um usuario
+cada reserva pertence a apenas uma sala
+
+Requisitos
+CRUD de cada entidade
+Relatório listagem de reservas do dia atual
